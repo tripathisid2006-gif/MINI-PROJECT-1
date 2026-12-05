@@ -18,7 +18,10 @@
     line-height: 60px;
     transition: all 0.3s linear;  
 }
-.sidebar{
+.btn_one i{
+    color: white;
+}      
+.sidebar_menu{
     position: fixed;
     left: -300px;
     width: 300px;
@@ -69,8 +72,7 @@
      font-weight: 500;    
 }
 .sidebar_menu.menu i{
-    width: 25px;
-    margin-right: 10px;
+    padding-right: 10px;
 }
 .sidebar_menu.social_media{
     position: absolute;
